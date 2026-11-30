@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The 2027 Vision Board Social</title>
-<meta name="description" content="A free, virtual evening in December to reflect on 2026, picture 2027, and build your vision board together.">
+<meta name="description" content="A free, virtual evening on Saturday, December 12 to reflect on 2026, picture 2027, build your vision board, and turn it into a plan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Caveat:wght@500;700&display=swap">
@@ -178,7 +178,7 @@ section { padding-block: clamp(2.5rem, 6vw, 4rem); }
 
 .flow {
   list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem;
   counter-reset: part;
 }
 .flow li {
@@ -264,7 +264,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 @media (max-width: 860px) {
   .hero-grid, .signup, .bring { grid-template-columns: minmax(0, 1fr); }
   .board { max-width: 30rem; margin-inline: auto; }
-  .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 520px) {
   .flow { grid-template-columns: minmax(0, 1fr); }
@@ -278,7 +277,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">A free evening · December 2026</p>
+      <p class="eyebrow">A free evening · Saturday, December 12</p>
       <h1>The <span class="year">2027</span> Vision Board Social
         <span class="hand">dream bigger, together</span>
       </h1>
@@ -286,12 +285,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <ul class="facts" aria-label="Event details">
         <li>Free</li>
         <li>Virtual</li>
-        <li>60–75 minutes</li>
-        <li>One evening in December</li>
+        <li>About 90 minutes</li>
+        <li>Saturday, December 12</li>
       </ul>
       <div class="cta-row">
         <a class="btn" href="#join">Count me in</a>
-        <span class="cta-note">The date goes out to the interest list first.</span>
+        <span class="cta-note">The link to join goes out by email.</span>
       </div>
     </div>
 
@@ -313,27 +312,32 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <div class="wrap">
       <div class="section-head">
         <h2 id="evening">How the evening goes</h2>
-        <p>Part reflection, part craft night, part catching up with women who also want next year to feel different. Cameras on if you like, pajamas welcome.</p>
+        <p>Part reflection, part craft night, part planning session, with women who also want next year to feel different. You leave with a board and a plan. Cameras on if you like, pajamas welcome.</p>
       </div>
       <ol class="flow">
         <li>
-          <h3>Look back at 2026</h3>
-          <p>A few guided prompts on what worked, what drained you, and what you're proud of.</p>
+          <h3>Reflect on 2026</h3>
+          <p>Look back without judgment: what worked, what drained you, and what you're proud of.</p>
           <span class="mins">~15 min</span>
         </li>
         <li>
-          <h3>Picture 2027</h3>
-          <p>Name how you want the year to feel, then the few things that would make it so.</p>
-          <span class="mins">~15 min</span>
+          <h3>Imagine your ideal life</h3>
+          <p>Picture 2027 without your current constraints. How do you want the year to feel?</p>
+          <span class="mins">~20 min</span>
         </li>
         <li>
           <h3>Build your board</h3>
-          <p>Cut, paste, or drag images together while we talk. Paper or digital, your call.</p>
+          <p>Cut, paste, and pin your images together while we talk.</p>
           <span class="mins">~30 min</span>
         </li>
         <li>
-          <h3>Share one intention</h3>
-          <p>Say one thing out loud to the group. It's easier to keep a promise someone heard.</p>
+          <h3>Reverse-engineer your vision</h3>
+          <p>Turn the board into a few clear goals for the year.</p>
+          <span class="mins">~15 min</span>
+        </li>
+        <li>
+          <h3>Set your 90-day commitments</h3>
+          <p>Choose your first commitments and say one out loud to the group.</p>
           <span class="mins">~10 min</span>
         </li>
       </ol>
@@ -376,7 +380,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="signup">
         <div class="intro">
           <h2 id="join-title">Want a seat?</h2>
-          <p>Add your name to the interest list. If enough of us are in, I'll send the date and the link. No cost, no catch.</p>
+          <p>Add your name to the interest list. Save your spot for Saturday, December 12 and I'll email you the link to join, plus reminders to get your board ready. No cost, no catch.</p>
         </div>
 
         <form id="signup-form" novalidate>
@@ -409,7 +413,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
         <div class="thanks" id="thanks" hidden>
           <p class="hand">You're on the list!</p>
-          <p>Thanks, <strong id="thanks-name"></strong>. Watch your inbox for the date.</p>
+          <p>Thanks, <strong id="thanks-name"></strong>. See you Saturday, December 12. Watch your inbox for the link.</p>
           <p id="thanks-next"></p>
         </div>
       </div>
@@ -420,7 +424,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <footer>
   <div class="wrap">
     <span>The 2027 Vision Board Social</span>
-    <span>A free virtual evening · December 2026</span>
+    <span>A free virtual evening · Saturday, December 12, 2026</span>
   </div>
 </footer>
 
