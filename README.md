@@ -1,6 +1,6 @@
 # vision-board-workshop
 
-Landing and sign-up page for **The 2027 Vision Board Social**, a free virtual evening in December 2026.
+Landing and sign-up page for **The 2027 Vision Board Social**, a free virtual evening on Saturday, December 12, 2026.
 
 ## What's here
 
